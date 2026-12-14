@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goyalson digital growth plan</title>
+<meta name="claude:search" content="A business audit and full digital plan for a furniture manufacturer: website scan findings, a new marketplace-style online store, a CRM that manages products, orders, staff, delivery, videos and ads, WhatsApp automations, social media handling with data-driven post ideas, unique order-tracking links and a retargeting ad strategy. Reads like an annual-report style strategy document with bold red charts and step lists.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f3eeeb);--mute:light-dark(#5b5552,#b3aaa5);--line:light-dark(#e6e1de,#2e2522);--acc:#ff4a1c;--acc-ink:#fff;--soft:light-dark(#fff1ec,#2a1712);--card:light-dark(#faf8f7,#1b1411)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5.4vw,56px)}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:12px}
+h3{font-size:22px;margin-bottom:6px}
+p{margin:0 0 12px;max-width:68ch}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:18px;align-items:center;white-space:nowrap;padding-block:12px}
+nav.top b{font-family:"Sofia Sans Condensed",sans-serif;font-size:20px;color:var(--acc);flex:none}
+nav.top .scroll{display:flex;gap:16px;font-size:14px;color:var(--mute)}
+nav.top .scroll a{text-decoration:none;flex:none}nav.top .scroll a:hover{color:var(--ink)}
+@media(max-width:900px){nav.top{position:static}}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+.lead{font-size:18px;color:var(--mute)}
+/* hero */
+.hero{padding:0;border:0}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:560px}
+.hero .txt{padding:56px 40px 48px max(20px,calc((100vw - 1240px)/2 + 20px))}
+.hero .pic{background:var(--acc);color:var(--acc-ink);display:flex;align-items:center;justify-content:center;padding:28px}
+.hero .pic svg{width:100%;max-width:620px;height:auto}
+.tag{display:inline-block;font-size:14px;font-weight:600;color:var(--acc);margin-bottom:14px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 20px;margin-top:28px}
+.figs div{border-top:2px solid var(--ink);padding-top:8px}
+.figs strong{display:block;font-family:"Sofia Sans Condensed",sans-serif;font-size:36px;line-height:1}
+.figs span{font-size:14px;color:var(--mute)}
+@media(max-width:900px){.hero .grid{grid-template-columns:1fr}.hero .txt{padding:40px 20px}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* bars */
+.bars{display:grid;gap:8px;margin:20px 0}
+.bar{display:grid;grid-template-columns:11em minmax(0,1fr) 3em;gap:10px;align-items:center;font-size:15px}
+.bar i{display:block;height:22px;background:var(--acc)}
+.bar em{font-style:normal;font-weight:700;text-align:right}
+@media(max-width:600px){.bar{grid-template-columns:8.5em minmax(0,1fr) 2.5em;font-size:14px}}
+/* issue list */
+.issues{display:grid;gap:0;margin-top:24px;border-top:2px solid var(--ink)}
+.issue{display:grid;grid-template-columns:7em minmax(0,1fr) minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.issue .sev{font-size:13px;font-weight:700}
+.issue .sev.h{color:var(--acc)}
+.issue b{display:block;margin-bottom:3px}
+.issue .fix{color:var(--mute)}
+.issue .fix b{color:var(--ink)}
+@media(max-width:760px){.issue{grid-template-columns:1fr;gap:6px}}
+/* cards */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:24px}
+.card{background:var(--card);padding:22px;border-radius:4px}
+.card ul{margin:8px 0 0;padding-left:18px}
+.card li{margin:3px 0}
+.card .k{font-size:13px;font-weight:700;color:var(--acc);margin-bottom:6px;display:block}
+/* table */
+table{width:100%;border-collapse:collapse;margin-top:20px;font-size:15px}
+th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;padding:8px 10px;border-bottom:2px solid var(--ink)}
+td{padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:0;margin-top:24px;counter-reset:s}
+.steps div{padding:16px 18px 16px 0;border-top:6px solid var(--acc);margin-right:8px}
+.steps div::before{counter-increment:s;content:counter(s);font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;font-size:30px;display:block;color:var(--acc)}
+.steps b{display:block;margin-bottom:4px}
+.steps span{font-size:15px;color:var(--mute)}
+/* tracking mock */
+.track{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:40px;align-items:start;margin-top:24px}
+.phone{border:2px solid var(--ink);border-radius:28px;padding:18px 18px 22px;background:var(--bg)}
+.phone .url{font-size:13px;background:var(--card);padding:6px 10px;border-radius:20px;margin-bottom:14px;color:var(--mute)}
+.phone .ord{font-weight:700}
+.phone .tl{margin:14px 0 0;padding:0;list-style:none}
+.phone .tl li{position:relative;padding:0 0 14px 26px;font-size:14px}
+.phone .tl li::before{content:"";position:absolute;left:4px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--line)}
+.phone .tl li::after{content:"";position:absolute;left:8px;top:16px;width:2px;bottom:0;background:var(--line)}
+.phone .tl li:last-child::after{display:none}
+.phone .tl li.d::before,.phone .tl li.d::after{background:var(--acc)}
+.phone .tl li.now::before{background:var(--acc);box-shadow:0 0 0 4px var(--soft)}
+.phone .tl small{display:block;color:var(--mute);font-size:13px}
+.phone .btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+.phone .btns span{border:1.5px solid var(--ink);text-align:center;padding:8px;font-size:13px;font-weight:600;border-radius:4px}
+.phone .btns span.p{background:var(--acc);border-color:var(--acc);color:#fff}
+@media(max-width:760px){.track{grid-template-columns:1fr}}
+/* ads funnel */
+.layers{display:grid;gap:10px;margin-top:24px}
+.layer{display:grid;grid-template-columns:minmax(0,var(--w)) minmax(0,1fr);gap:0;align-items:stretch}
+.layer .l{background:var(--acc);color:#fff;padding:14px 16px;font-weight:700;font-size:15px}
+.layer .r{background:var(--card);padding:14px 16px;font-size:15px}
+.layer .r small{display:block;color:var(--mute);font-size:13px;margin-top:3px}
+@media(max-width:760px){.layer{grid-template-columns:1fr}}
+.note{background:var(--soft);padding:18px 20px;border-left:6px solid var(--acc);margin-top:24px}
+.note p:last-child{margin:0}
+/* roadmap */
+.road{display:grid;gap:10px;margin-top:24px}
+.ph{display:grid;grid-template-columns:12em minmax(0,1fr);gap:14px;align-items:center}
+.ph .t{position:relative;height:40px;background:var(--card)}
+.ph .t i{position:absolute;top:0;bottom:0;background:var(--acc);color:#fff;font-style:normal;font-size:13px;font-weight:600;display:flex;align-items:center;padding:0 10px;white-space:nowrap;overflow:hidden}
+.ph b{font-size:15px}
+.ph small{display:block;color:var(--mute);font-size:13px;font-weight:400}
+.wk{display:grid;grid-template-columns:12em minmax(0,1fr);gap:14px;font-size:12px;color:var(--mute)}
+.wk div{display:flex;justify-content:space-between}
+@media(max-width:600px){.ph,.wk{grid-template-columns:1fr}.wk span:first-child{display:none}}
+.check{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px 28px}
+.check li{padding:10px 0 10px 30px;border-bottom:1px solid var(--line);position:relative}
+.check li::before{content:"";position:absolute;left:0;top:13px;width:16px;height:16px;border:2px solid var(--acc);border-radius:3px}
+.check li small{display:block;color:var(--mute)}
+footer{padding:36px 0 60px;color:var(--mute);font-size:14px}
+.cta{background:var(--acc);color:#fff;border:0;padding:72px 0}
+.cta h2{font-size:clamp(34px,5vw,54px);max-width:16ch}
+.cta p{font-size:18px;margin:14px 0 0}
+.cta .wa{display:inline-flex;align-items:center;min-height:52px;margin-top:26px;padding:0 28px;background:#111;color:#fff;font-weight:700;font-size:18px;text-decoration:none;border-radius:4px}
+.cta .wa:hover{background:#000}.cta .wa:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.cta .num{font-size:16px;margin-top:10px;opacity:.9}
+.ping{border:2px solid var(--ink);border-radius:10px;padding:18px 20px;background:var(--bg)}
+.ping .hd{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:var(--mute);margin-bottom:8px}
+.ping .hd b{color:var(--acc)}
+.ping h3{font-size:24px}
+.ping .st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+.ping .st div{background:var(--card);padding:8px 10px;font-size:13px;color:var(--mute)}
+.ping .st strong{display:block;font-family:"Sofia Sans Condensed",sans-serif;font-size:24px;color:var(--ink)}
+.ping .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.ping .acts span{border:1.5px solid var(--ink);padding:8px 12px;font-size:13px;font-weight:600;border-radius:4px}
+.ping .acts span.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start;margin-top:24px}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="top"><div class="wrap"><b>Goyalson® plan</b><div class="scroll">
+<a href="#audit">Scan results</a><a href="#website">New website</a><a href="#crm">CRM</a><a href="#social-crm">Social posts</a><a href="#automation">Automations</a><a href="#tracking">Order tracking</a><a href="#videos">Videos</a><a href="#ads">Ads</a><a href="#social">Social media</a><a href="#roadmap">Roadmap</a><a href="#contact">Contact</a>
+</div></div></nav>
+
+<section class="hero"><div class="grid">
+<div class="txt">
+<span class="tag">Goyal Steel &amp; Furniture Ind., Rohtak Road, Jind · scanned 14 Dec 2026</span>
+<h1>Goyalson has the products and the reputation. The new system turns them into orders.</h1>
+<p class="lead" style="margin-top:18px">The current site lists 167 products, but it sends buyers to Amazon, shows the same 4.5★ on every product, and leaves tracking to courier websites. We'll rebuild it as a marketplace-style store. One CRM will run the store, WhatsApp, delivery, videos and ads.</p>
+<div class="figs">
+<div><strong>167</strong><span>products extracted</span></div>
+<div><strong>850</strong><span>product photos saved</span></div>
+<div><strong>13</strong><span>categories</span></div>
+<div><strong>4.6★</strong><span>208 Google reviews</span></div>
+<div><strong>1,070</strong><span>Instagram followers</span></div>
+<div><strong>115</strong><span>products link out to Amazon</span></div>
+</div>
+</div>
+<div class="pic" aria-label="Diagram: one CRM at the centre connected to the website, WhatsApp, Instagram and Facebook, Google, YouTube, Amazon, courier and payments">
+<svg viewBox="0 0 600 520" role="img" font-family="Instrument Sans, sans-serif">
+<g stroke="#fff" stroke-width="2" stroke-opacity=".55" fill="none">
+<path d="M300 260 L300 70"/><path d="M300 260 L505 120"/><path d="M300 260 L540 270"/><path d="M300 260 L500 420"/><path d="M300 260 L300 460"/><path d="M300 260 L100 420"/><path d="M300 260 L60 270"/><path d="M300 260 L95 120"/>
+</g>
+<rect x="190" y="200" width="220" height="120" rx="6" fill="#fff"/>
+<text x="300" y="250" text-anchor="middle" font-family="Sofia Sans Condensed, sans-serif" font-weight="800" font-size="36" fill="#ff4a1c" textLength="190" lengthAdjust="spacingAndGlyphs">GOYALSON CRM</text>
+<text x="300" y="280" text-anchor="middle" font-size="15" fill="#111">one database · one login</text>
+<g font-size="16" font-weight="600" fill="#fff" text-anchor="middle">
+<g><rect x="215" y="40" width="170" height="44" rx="22" fill="#111"/><text x="300" y="68">Website store</text></g>
+<g><rect x="430" y="98" width="150" height="44" rx="22" fill="#111"/><text x="505" y="126">WhatsApp</text></g>
+<g><rect x="470" y="248" width="125" height="44" rx="22" fill="#111"/><text x="532" y="276">Payments</text></g>
+<g><rect x="420" y="398" width="160" height="44" rx="22" fill="#111"/><text x="500" y="426">Courier + tracking</text></g>
+<g><rect x="225" y="440" width="150" height="44" rx="22" fill="#111"/><text x="300" y="468">Meta + Google ads</text></g>
+<g><rect x="20" y="398" width="160" height="44" rx="22" fill="#111"/><text x="100" y="426">YouTube + Reels</text></g>
+<g><rect x="5" y="248" width="115" height="44" rx="22" fill="#111"/><text x="62" y="276">Amazon</text></g>
+<g><rect x="20" y="98" width="150" height="44" rx="22" fill="#111"/><text x="95" y="126">Instagram + FB</text></g>
+</g>
+</svg>
+</div>
+</div></section>
+
+<section id="audit"><div class="wrap">
+<h2>The scan found a good catalogue held back by trust and tracking gaps</h2>
+<p class="lead">We read every page of goyalson.com, the Google Business profile, Instagram, Facebook and YouTube. The full catalogue (titles, prices, MRP, bulk-price slabs, colours, specs, HSN codes, descriptions, warranty and delivery notes, and all photos) is saved and ready to import.</p>
+<h3 style="margin-top:28px">Products per category on the current site</h3>
+<div class="bars" id="cats"></div>
+<p style="color:var(--mute);font-size:14px">Chair Parts is the largest category at 60 of 167 products. It should have its own spare-parts section with a "find by model" search.</p>
+
+<h3 style="margin-top:36px">What to fix, most important first</h3>
+<div class="issues" id="issues"></div>
+</div></section>
+
+<section id="website"><div class="wrap">
+<h2>New website: marketplace layout, Goyalson's own brand</h2>
+<p class="lead">The layout follows big Indian marketplaces: a search bar that is always visible, a category strip, deal rows, a filter sidebar and a rich product page. The colours, logo and voice stay Goyalson's own (red, black, white), with no other brand's look. Every product, price, banner and offer on the site is edited from the CRM.</p>
+<div class="cols" id="webcols"></div>
+<div class="note"><p><b>SEO is kept safe during the switch.</b> Every old link like <code>product-detail.php?slug=goyalson-ergonomic-swivel-3713</code> will permanently redirect (301) to a clean new URL like <code>/office-chairs/ergonomic-revolving-chair-coffee</code>. Google rankings and shared links keep working.</p></div>
+</div></section>
+
+<section id="crm"><div class="wrap">
+<h2>One CRM runs every part of the business</h2>
+<p class="lead">The owner, managers, showroom sales, bulk-order staff and delivery team each log in with their own role and see only what they need. The website reads from the same database, so there's no second admin panel.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>Module</th><th>What it does</th><th>Who uses it</th></tr></thead><tbody id="crmrows"></tbody></table></div>
+</div></section>
+
+<section id="social-crm"><div class="wrap">
+<h2>Social media handled from the CRM, with post ideas from real sales data</h2>
+<p class="lead">The CRM watches orders, website visits, cart adds and enquiries for every product. When something is worth posting, it pings the marketing team on WhatsApp and in the CRM with a ready post idea, photos and caption. If it should also run as an ad, one tap sends it to Instagram, Facebook or Google, and the results come back to the same screen.</p>
+<div class="two">
+<div class="ping" aria-label="Sample post-idea alert in the CRM">
+<div class="hd"><b>High demand · post idea</b><span>Sample alert</span></div>
+<h3>802 Mesh office chair is selling fast</h3>
+<div class="st"><div><strong>24</strong>orders this week</div><div><strong>+60%</strong>vs last week</div><div><strong>1,140</strong>site visits</div></div>
+<p style="margin:0;font-size:15px"><b>Suggested:</b> 15-second Reel showing the tilt, height lever and wheels. Caption: “Jind's best-selling office chair, ₹3,699, delivered across Jind.” Product link attached.</p>
+<div class="acts"><span class="p">Post now</span><span>Schedule</span><span>Boost as ad</span><span>Skip</span></div>
+</div>
+<div>
+<h3>What the CRM handles</h3>
+<ul style="margin:8px 0 0;padding-left:18px">
+<li>One calendar for Instagram, Facebook, YouTube and Google Business posts</li>
+<li>Ready brand templates, so every post looks like Goyalson</li>
+<li>Captions in Hindi and English, with hashtags for Jind and Haryana</li>
+<li>Comments and DMs in one inbox, with enquiries turned into leads</li>
+<li>Owner approves posts on WhatsApp before they go out</li>
+<li>Any post can become an ad: set budget, area and days</li>
+<li>Results per post and ad: reach, DMs, enquiries, orders, revenue</li>
+</ul>
+</div>
+</div>
+<h3 style="margin-top:36px">When the CRM pings the team</h3>
+<div class="cols" id="pings"></div>
+<h3 style="margin-top:36px">From idea to ad, in one place</h3>
+<div class="steps" id="socflow"></div>
+<h3 style="margin-top:36px">Weekly posting rhythm</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Day</th><th>Post</th><th>Idea</th></tr></thead><tbody id="ideas"></tbody></table></div>
+</div></section>
+
+<section id="automation"><div class="wrap">
+<h2>Automations replace the daily phone-and-notebook work</h2>
+<p class="lead">Each rule runs by itself. Staff only act when the CRM assigns them a task.</p>
+<div class="scroll"><table class="stack"><thead><tr><th>When this happens</th><th>The system does this automatically</th></tr></thead><tbody id="autorows"></tbody></table></div>
+</div></section>
+
+<section id="tracking"><div class="wrap">
+<h2>Every order gets its own tracking link</h2>
+<p class="lead">Today the shipping policy tells customers to track on the courier's website. In the new system, each order gets a short, unguessable link. It's sent on WhatsApp and SMS and shows the whole journey under the Goyalson brand.</p>
+<div class="track">
+<div class="phone" aria-label="Sample tracking page on a phone">
+<div class="url">goyalson.com/t/K7Q2XP9M</div>
+<div class="ord">Order GS-24519 · 10 × Mesh revolving chair</div>
+<small style="color:var(--mute)">Sample order, for illustration</small>
+<ul class="tl">
+<li class="d">Order placed<small>12 Dec, 11:04 am · Paid ₹37,000</small></li>
+<li class="d">Confirmed and invoice sent<small>12 Dec, 11:20 am</small></li>
+<li class="d">Packed at Jind factory<small>13 Dec, 4:45 pm</small></li>
+<li class="now">Shipped with Delhivery<small>AWB 1234 5678 · live courier status shown here</small></li>
+<li>Out for delivery</li>
+<li>Delivered<small>Then: photo proof, assembly guide video, rate us</small></li>
+</ul>
+<div class="btns"><span class="p">WhatsApp support</span><span>Download invoice</span></div>
+</div>
+<div>
+<div class="steps" style="margin-top:0">
+<div><b>Order is created</b><span>CRM makes a random 8-character code, so customers can't guess other orders.</span></div>
+<div><b>Link is sent</b><span>WhatsApp and SMS go out automatically with the link.</span></div>
+<div><b>Status updates itself</b><span>Staff tap a status in the CRM, and courier updates come in automatically through Shiprocket.</span></div>
+<div><b>Customer is told at each step</b><span>Each change sends a WhatsApp message with the same link.</span></div>
+<div><b>After delivery</b><span>The page asks for a real review and offers an "order again" button with bulk pricing.</span></div>
+</div>
+<p style="margin-top:20px">There's no login. The link opens the order straight away, while the phone number stays masked. Staff can deactivate or re-issue a link from the CRM. Bulk and B2B orders can show part-shipments, such as "6 of 10 chairs delivered".</p>
+</div>
+</div>
+</div></section>
+
+<section id="videos"><div class="wrap">
+<h2>Videos: upload once in the CRM, publish everywhere</h2>
+<p class="lead">YouTube has 255 short product videos, but none of the 167 product pages shows one, and the channel hasn't posted in a year. The video module fixes this.</p>
+<div class="steps" id="vidsteps"></div>
+<div class="cols">
+<div class="card"><span class="k">In the CRM</span><h3>Video library</h3><ul><li>Drag-and-drop upload from phone or PC</li><li>Auto-compression for fast mobile playback</li><li>Tag by product, category and use (ad, reel, demo, assembly)</li><li>Mark one video as each product's main video</li></ul></div>
+<div class="card"><span class="k">Publishing</span><h3>One click, four places</h3><ul><li>Product page on the website</li><li>YouTube (title, description and product link filled in automatically)</li><li>Instagram Reel and Facebook Reel</li><li>Saved in the ad library, ready for campaigns</li></ul></div>
+<div class="card"><span class="k">Existing 255 videos</span><h3>Matched to products</h3><ul><li>Imported from the YouTube channel</li><li>Matched to the right product by title</li><li>Shown on product pages from day one</li></ul></div>
+</div>
+</div></section>
+
+<section id="ads"><div class="wrap">
+<h2>Ads that follow the buyer: someone who searches for a product sees that product again and again</h2>
+<p class="lead">You asked that anyone who searches for a product in the target area, or visits the website or social pages, keeps seeing Goyalson's ad for that exact product. That's done with six layers working together. The CRM sends the product catalogue and audiences to Meta and Google automatically, so the ads always show the right product at the current price.</p>
+<div class="layers" id="layers"></div>
+<h3 style="margin-top:36px">Targeting areas</h3>
+<div class="cols">
+<div class="card"><span class="k">Local retail</span><h3>Jind + 60 km</h3><p>Includes Narwana, Safidon, Julana, Uchana, Kaithal and Rohtak. Ads say "Visit our Rohtak Road factory showroom" and offer free local delivery.</p></div>
+<div class="card"><span class="k">Bulk / institutional</span><h3>Haryana, Punjab, Delhi NCR</h3><p>Schools, offices, hospitals and salons. These ads lead with bulk-price slabs and a "Get a quote in 10 minutes on WhatsApp" button.</p></div>
+<div class="card"><span class="k">All-India online</span><h3>Pan-India, best sellers only</h3><p>Mesh chairs, revolving chairs and stools that ship well by courier, using Shopping and catalog ads.</p></div>
+</div>
+<h3 style="margin-top:36px">What you control from the CRM</h3>
+<div class="cols" id="adctl"></div>
+<div class="note">
+<p><b>Limits, stated plainly.</b></p>
+<p>No advertiser can make sure a person sees <i>only</i> their ads, because Google and Meta run an auction for every ad slot. What we can do is make Goyalson win most of the auctions for its own products in its own area. That means bidding for a high share of impressions on core product searches, showing the exact product the person viewed, and setting how often each person sees it, for example 3–5 times a day for 14 days.</p>
+<p>Visitor-based ads need a cookie-consent banner and an updated privacy policy (India's DPDP Act). Both are included. Ads run from Goyalson's own Meta and Google ad accounts, paid by Goyalson. The CRM connects to them, but the accounts stay Goyalson's.</p>
+</div>
+</div></section>
+
+<section id="social"><div class="wrap">
+<h2>Social media: same effort, aimed at orders</h2>
+<div class="cols" id="socials"></div>
+</div></section>
+
+<section id="roadmap"><div class="wrap">
+<h2>Roadmap: about 10 weeks to full launch</h2>
+<p class="lead">This is an estimate for one build team. Each phase ends with something Goyalson can use straight away.</p>
+<div class="road" id="road"></div>
+<h3 style="margin-top:36px">Technology</h3>
+<div class="scroll"><table class="stack"><thead><tr><th>Part</th><th>Tool</th><th>Why</th></tr></thead><tbody id="tech"></tbody></table></div>
+</div></section>
+
+<section id="contact" class="cta"><div class="wrap">
+<h2>Reply to me on WhatsApp for more details</h2>
+<p>I can walk you through this plan, show a demo of the new website and CRM, and answer any questions about cost, timeline or ads.</p>
+<a class="wa" href="https://wa.me/917439394214?text=Hi%2C%20I%20saw%20the%20Goyalson%20digital%20plan%20and%20would%20like%20more%20details." target="_blank" rel="noopener">Chat on WhatsApp</a>
+<p class="num">+91 74393 94214</p>
+</div></section>
+
+<footer><div class="wrap">Sources: goyalson.com (all pages and 167 product pages, read 14 Dec 2026), Google Maps listing for Goyal Steel &amp; Furniture Industry, instagram.com/goyalsonfurniture, the Goyalson Furniture Facebook page, and youtube.com/@goyalfurniture4351. Follower and review counts are as shown on 14 Dec 2026.</div></footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+
+const cats=[["Chair Parts",60],["Visitor Chair",18],["Leatherette Visitor Chair",13],["Revolving Chair",13],["Boss Revolving Chair",11],["Executive Table",11],["Dining Chair",10],["Mesh Chairs",8],["Stools",7],["School Furniture",6],["Salon Products",5],["Table",3],["Tijori",2]];
+$('cats').innerHTML=cats.map(([n,v])=>`<div class="bar"><span>${n}</span><i style="width:${v/60*100}%"></i><em>${v}</em></div>`).join('');
+
+const issues=[
+["High","Every product shows 4.5★, even with “No reviews yet”","All 167 products show the same rating with no reviews behind it. Buyers notice, and India's consumer rules on online reviews forbid ratings without real reviews.","Show only real reviews. Import the 208 Google reviews (4.6★) to the homepage, and after each delivery ask the buyer for a review on WhatsApp."],
+["High","Buyers are sent to Amazon","115 product pages have a “Shop on Amazon” button. Each click is a lost direct sale, and Amazon keeps the customer data.","Keep Amazon as a sales channel, but take the button off the site. Offer a website-only price or coupon, and bring Amazon orders into the CRM."],
+["High","Minimum order quantities with no explanation","132 of 167 products open with a quantity of 2–30 (most often 8 or 20). A home buyer who wants one chair can't buy it.","Give each product a retail price for single pieces and a separate bulk-price table with a “Get bulk quote” button."],
+["High","No real order tracking","The shipping policy tells buyers to use the courier's website.","Give every order its own branded tracking link with automatic WhatsApp updates (see the tracking section)."],
+["Medium","No video on any product page","255 YouTube videos exist, but none appears on a product page, and the channel's last upload was a year ago.","Import the videos, match them to products, and post new ones through the CRM's video module."],
+["Medium","Long, repeated product titles","Titles average 142 characters, Amazon-style, and 13 groups of products have near-identical titles. They compete with each other in Google.","Use short titles with model names, merge duplicates into one product with colour variants, and keep the long keyword text in the SEO fields."],
+["Medium","No local search presence","The site title says “Office furniture in India” and never mentions Jind or Haryana. Hours conflict: the site says Mon–Sat 10–6, Google says 8 AM.","Add pages for “office chairs in Jind” and “school furniture Haryana”, set the right opening hours everywhere, and add LocalBusiness schema."],
+["Medium","Old-style links","URLs like product-detail.php?slug=…-3713 carry random numbers.","Use clean URLs, with a 301 redirect from every old link."],
+["Low","Search is hidden behind an icon","The search box only opens after clicking the magnifier.","Show a full-width search bar on every page, with suggestions, typo tolerance and Hindi words (कुर्सी, मेज़)."],
+["Low","Strict policies with no explanation","No cancellation and no returns, only part replacement.","Keep the policy if the owner wants to, but state it on the product page before checkout and offer free cancellation before dispatch, which lifts conversion."]
+];
+$('issues').innerHTML=issues.map(([s,t,d,f])=>`<div class="issue"><span class="sev ${s=='High'?'h':''}">${s}</span><div><b>${t}</b>${d}</div><div class="fix"><b>Fix</b>${f}</div></div>`).join('');
+
+const web=[
+["Home","Marketplace home",["Always-visible search with suggestions","Category strip with icons","Banner slider controlled from the CRM","Deals of the day with countdown","Best sellers, new arrivals, recently viewed","Shop by need: office, school, salon, home, hospital","Google reviews strip and factory video"]],
+["Browse","Category and search pages",["Filters: price, material, colour, back type, arm type, rating, in stock","Sort by popularity, price, newest, discount","Grid and list view, quick view","Compare up to 4 products","Spare parts “find by chair model”"]],
+["Product","Product page",["Zoomable gallery with photos per colour","Product video and 360° spin","Retail price, MRP, discount and bulk-price slabs","Pincode check showing delivery date and COD availability","Specs table, HSN, warranty, assembly guide","Real reviews with photos, Q&A","Similar products, often bought together"]],
+["Buy","Cart and checkout",["Login by OTP on mobile, no password","UPI, cards, net banking, EMI, COD, part-advance","GST invoice with company GSTIN field","Coupons and automatic bulk discounts","Saved addresses, one-tap reorder"]],
+["Bulk","B2B and institutions",["Request-a-quote cart for schools and offices","Quote PDF on WhatsApp within minutes","Custom colour or branding enquiry","Dealer and reseller login with dealer prices"]],
+["Trust","Account and trust",["My orders with tracking links","Wishlist, invoices, warranty claims with photo upload","WhatsApp chat button on every page","Showroom map, visit booking, factory story","Hindi / English toggle","Fast on mobile: pages under 2 seconds on 4G"]]
+];
+$('webcols').innerHTML=web.map(([k,h,l])=>`<div class="card"><span class="k">${k}</span><h3>${h}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const crm=[
+["Products & catalogue","Add or edit products, photos, videos, colour variants, retail and bulk prices, specs, HSN and SEO fields. Changes go live on the website instantly. Bulk upload by Excel.","Owner, manager"],
+["Inventory","Stock by factory and showroom, raw material and parts, low-stock alerts, supplier list, purchase orders.","Manager, store"],
+["Leads & enquiries","Every enquiry lands here: website, WhatsApp, Instagram, Facebook, ad forms, calls and IndiaMART. Lead score, auto-assignment to salespeople, follow-up reminders.","Sales"],
+["Quotes (B2B)","Make a quote in 1 minute from bulk-price slabs and send it as a PDF on WhatsApp. Track opened, accepted or expired, and convert to an order in one click.","Bulk sales"],
+["Orders","Website, showroom, phone and Amazon orders in one list. Payments, part-payments, COD, GST invoices, credit notes.","Sales, accounts"],
+["Delivery & dispatch","Courier booking with Shiprocket, local delivery runs, driver app with photo proof, tracking links.","Dispatch, drivers"],
+["Customers","Full history per buyer: orders, quotes, chats, reviews, warranty claims. Segments such as schools, offices, salons and retail.","Sales, support"],
+["Support & warranty","Tickets from WhatsApp with photos. Replacement-part dispatch and a log of the 3-month warranty.","Support"],
+["Marketing & ads","Ad campaigns, audiences, product feed, coupons, festival offers, WhatsApp broadcasts, results per rupee spent.","Owner, marketing"],
+["Videos & content","Video library, posting to YouTube, Instagram and Facebook, content calendar.","Marketing"],
+["Social media","Post ideas from sales and visitor data, pings for new and high-demand products, approval, scheduled posting, comments and DMs inbox, boost any post as an ad.","Marketing, owner"],
+["Website control","Banners, homepage rows, offers, pages, policies, FAQ, reviews moderation.","Marketing"],
+["Staff & roles","Logins with permissions, sales targets and commission, attendance, activity log.","Owner"],
+["Reports","Daily WhatsApp summary to the owner: sales, enquiries, pending deliveries, ad spend vs sales, top products, dues.","Owner"]
+];
+$('crmrows').innerHTML=crm.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+const auto=[
+["Someone sends an enquiry (site, WhatsApp, Instagram, ad form)","Saved as a lead, given to the next salesperson, and an instant WhatsApp reply goes out with the catalogue and price. If there's no follow-up within 2 hours, the manager is alerted."],
+["A cart is left without paying","Reminders after 1 hour and 24 hours on WhatsApp, the second one with a small coupon. The person is also added to the retargeting ad audience."],
+["A bulk quote is not answered in 2 days","Follow-up on WhatsApp, and a call task for the salesperson on day 4."],
+["An order is placed","GST invoice, confirmation and tracking link sent. Stock goes down and the dispatch team gets a task."],
+["Order status changes or the courier scans","Tracking page updates and the customer gets a WhatsApp message."],
+["Order is delivered","After 2 days, a review request. After 7 days, assembly tips. After 90 days, a warranty check. After 11 months, a reorder offer for offices and schools."],
+["A product's orders, visits or cart adds jump","Marketing team gets a ping with a ready post idea, and a one-tap option to boost it as an ad."],
+["Stock falls below the limit","Alert to the manager and a draft purchase order for the supplier."],
+["New product is added in the CRM","Goes live on the site, is added to the Google and Meta catalogues, and a draft Reel or post is created."],
+["Festival or school season (Diwali, March–April admissions)","Scheduled WhatsApp broadcast to the right segment, with matching ads switched on."],
+["Every evening at 8 pm","Owner gets the day's summary on WhatsApp."]
+];
+$('autorows').innerHTML=auto.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+const vs=[["Upload","Phone or PC, any format, straight into the CRM."],["Process","Auto-compressed, thumbnail picked, vertical 9:16 copy made for Reels."],["Tag","Choose the product, and the title, description and hashtags are filled in."],["Publish","Website, YouTube, Instagram and Facebook, now or scheduled."],["Promote","Use it in an ad with one click, and see its views and sales."]];
+$('vidsteps').innerHTML=vs.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+const layers=[
+["100%","Google Search ads","Shows when someone in the target area searches “office chair in Jind”, “revolving chair price”, “school bench Haryana” and similar.","Bid for top position on core product terms, so Goyalson appears on most of these searches."],
+["90%","Google Shopping / Performance Max","Product photo, price and name appear on Google, YouTube, Gmail and Maps for the same searches.","Fed automatically from the CRM catalogue, so prices are always current."],
+["80%","Google & YouTube search-intent audiences","People who recently searched these products on Google later see Goyalson video ads on YouTube and banner ads on websites.","Built from a list of search terms, within the target area."],
+["70%","Product retargeting (website visitors)","Someone who viewed a product on goyalson.com sees that exact product, at its current price, on Instagram, Facebook, YouTube and Google sites.","Meta catalog ads and Google dynamic remarketing. Frequency set to 3–5 times a day for 14 days."],
+["60%","Social profile engagers","People who visited the Instagram or Facebook profile, watched a Reel, messaged or saved a post see best-seller and offer ads.","Meta engagement audiences, refreshed daily."],
+["50%","Past customers and leads from the CRM","Leads and buyers (phone numbers, encrypted before upload) get reorder, accessory and bulk-offer ads. Lookalike audiences find similar buyers.","Synced from the CRM every night."]
+];
+$('layers').innerHTML=layers.map(([w,t,d,h])=>`<div class="layer" style="--w:${w}"><div class="l">${t}</div><div class="r">${d}<small>${h}</small></div></div>`).join('').replace(/--w:(\d+)%/g,(m,n)=>`--w:${Math.max(30,n*0.42)}%`);
+
+const ctl=[
+["Launch","Create a campaign from a template (product, area, budget, dates), pick the video or photos, and it's published to Meta or Google."],
+["Run","Pause, resume or change budget, set the area radius and frequency, switch offers on and off, all from the CRM."],
+["Measure","Spend, clicks, enquiries, orders and revenue per campaign. Every order is traced to the ad that brought it, using Meta CAPI and Google offline conversions."],
+["Audiences","Visitors, cart abandoners, engagers, buyers and bulk leads sync to Meta and Google automatically."]
+];
+$('adctl').innerHTML=ctl.map(([k,d])=>`<div class="card"><span class="k">${k}</span><p style="margin:0">${d}</p></div>`).join('');
+
+const soc=[
+["Instagram","1,070 followers, 1,026 posts",["Profile link goes to a link page with Shop, Bulk quote and Track order","Shopping tags on posts and Reels so products are tappable","3 Reels a week from the CRM content calendar","Highlights: Reviews, Factory, Bulk orders, Delivery, Offers","DMs flow into the CRM as leads"]],
+["Facebook","775 followers, active",["Meta Shop synced with the CRM catalogue","Same Reels posted automatically","Lead-form ads for bulk orders"]],
+["YouTube","37 subscribers, 255 videos, no upload in a year",["Playlists by category","Each video description links to its product page","Shorts restarted from the CRM video module","Assembly-guide videos linked from the tracking page"]],
+["Google Business","4.6★ from 208 reviews",["Fix opening hours to match the website","Product listings synced from the CRM","A weekly offer post","Reply to every review (with a template in the CRM)","Review link sent after each delivery"]]
+];
+$('socials').innerHTML=soc.map(([k,h,l])=>`<div class="card"><span class="k">${h}</span><h3>${k}</h3><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const road=[
+["Foundation","CRM core, catalogue import, design",0,2],
+["Website","Store, checkout, payments, SEO redirects",2,3],
+["Orders & delivery","Tracking links, Shiprocket, WhatsApp",4,2],
+["Automations","Leads, carts, reviews, reports",5,2],
+["Videos & ads","Video module, catalog feeds, ad control",7,2],
+["Launch & grow","Go live, ads on, monthly tuning",9,1]
+];
+$('road').innerHTML=`<div class="wk"><span></span><div>${Array.from({length:10},(_,i)=>`<span>W${i+1}</span>`).join('')}</div></div>`+road.map(([b,s,st,len])=>`<div class="ph"><b>${b}<small>${s}</small></b><div class="t"><i style="left:${st*10}%;width:${len*10}%">${len} wk</i></div></div>`).join('');
+
+const tech=[
+["Website + CRM","Next.js on one codebase","Fast pages, good SEO, the CRM and store share one login system"],
+["Database","PostgreSQL (Supabase)","Reliable, with backups and role-based access"],
+["Photos & videos","Cloudinary or Bunny Stream","Automatic resizing and compression, fast playback in India"],
+["Payments","Razorpay","UPI, cards, EMI, COD, payment links"],
+["Courier","Shiprocket","Many couriers, rate comparison, live tracking updates into the CRM"],
+["WhatsApp","WhatsApp Business Cloud API","Automatic messages, broadcasts, chat inbox in the CRM"],
+["Ads","Meta Marketing API, Google Ads API, Merchant Center","Campaigns, catalogues and audiences controlled from the CRM"],
+["Analytics","GA4, Meta Pixel + Conversions API","Shows which ad brought which order"]
+];
+$('tech').innerHTML=tech.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+const pings=[
+["New product added","Goes live on the site, and a post is drafted straight away: photos, Hindi and English caption, hashtags and a “Shop now” link.","Launch Reel + carousel post"],
+["High demand","Orders or visits for a product jump this week, e.g. “+60% orders, 1,140 visits”. Marketing is pinged to post it while it's hot.","Best-seller Reel, “Selling fast” story"],
+["Many visitors, few orders","People look but don't buy. The CRM suggests a demo video, a comparison post or a limited-time offer.","Feature demo, price-drop story"],
+["Added to cart, not bought","A product sits in many carts. The CRM suggests a story offer and a retargeting ad for those carts.","Offer story + retargeting ad"],
+["Back in stock","Restocked items that people asked about get a post, and everyone who enquired gets a WhatsApp alert.","“Back in stock” story"],
+["5★ review received","A good review with a photo becomes a ready-made testimonial post (with the buyer's permission).","Review card post"],
+["Bulk order delivered","A school, office or salon setup becomes a case-study post, if the client agrees.","Before/after carousel"],
+["Festival or season coming","Diwali, new financial year office setups, school admissions in March–April, wedding season for salons.","Offer posts + scheduled ads"],
+["Slow-moving stock","Items with no sales for 60 days are flagged for a combo deal or clearance post.","Combo / clearance post"]
+];
+$('pings').innerHTML=pings.map(([t,d,s])=>`<div class="card"><span class="k">Ping</span><h3>${t}</h3><p>${d}</p><p style="margin:0;font-size:14px"><b>Suggested post:</b> ${s}</p></div>`).join('');
+
+const flow=[["Plan","Weekly content calendar, filled with suggestions from sales data."],["Create","Brand templates for posts, Reels and stories, with captions in Hindi and English."],["Approve","Owner approves or edits on WhatsApp with one tap."],["Publish","Instagram, Facebook, YouTube and Google Business, now or scheduled."],["Boost","Optional: turn any post into an ad with a budget, area and number of days."],["Measure","Reach, DMs, enquiries, orders and revenue from each post and ad."]];
+$('socflow').innerHTML=flow.map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+
+const ideas=[["Monday","Product Reel","One chair, 15 seconds: tilt, height, wheels, price."],["Wednesday","Customer proof","A delivery, setup or review from a real buyer."],["Friday","Offer or bulk deal","Bulk price slabs for schools and offices, weekend offer."],["Sunday","Factory story","How chairs are made in Jind, quality checks, the team."]];
+$('ideas').innerHTML=ideas.map(([d,t,x])=>`<tr><td>${d}</td><td>${t}</td><td>${x}</td></tr>`).join('');
+}
+</script>
+</body>
+</html>
